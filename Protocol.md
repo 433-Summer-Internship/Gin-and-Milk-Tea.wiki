@@ -1,6 +1,7 @@
 Header  
-- type
-- body-length
+- type(short)
+- body-length(int)
+- 총 6byte
 
 Body
 - Request: 요청에 필요한 데이터
