@@ -1,6 +1,6 @@
 Header  
-type
-body-length
+- type
+- body-length
 
 Body
 - Request: 요청에 필요한 데이터
